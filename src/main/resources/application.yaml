@@ -1,5 +1,13 @@
 spring:
   application:
     name: MovieTicketBooking
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/book_my_show
+    username: root
+    password: test
+    driver-class-name : com.mysql.cj.jdbc.Driver
 server:
   port:8050
+
+
