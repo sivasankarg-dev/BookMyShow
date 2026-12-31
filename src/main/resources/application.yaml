@@ -1,3 +1,5 @@
 spring:
   application:
     name: MovieTicketBooking
+server:
+  port:8050
